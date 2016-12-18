@@ -1,3 +1,12 @@
+## Summary
+
+This utility is designed to measure the path traveled by the mouse cursor. It can be used to measure distances on maps, in the measurement of the size of the elements, and just for fun.
+
+## О программе
+
+Эта утилита предназначена для измерения пути пройденого курсором мыши. Может применятся для измерений расстояний на картах, при измерении размера элементов и просто для развлечения.
+
+
 ## Download
 [mouse.msi](https://github.com/vkorotenko/mouse/releases/download/v1.0/mouse.msi)
 
